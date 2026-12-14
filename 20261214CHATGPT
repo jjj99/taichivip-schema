@@ -135,8 +135,8 @@
       "@type": "WebPage",
       "@id": "https://www.taichivip.com/#webpage",
       "url": "https://www.taichivip.com/",
-      "name": "台北太極拳教學、新北太極拳教學、養生太極拳｜允軒陳氏太極拳研究會",
-      "description": "允軒陳氏太極拳研究會以陳氏太極拳為核心，在台北、新北開設太極拳教學課程，包含新手入門班、樂齡太極與企業太極社團。",
+      "name": "台北太極拳教學、新北太極拳教學、養生太極拳 允軒陳氏太極拳研究會",
+      "description": "允軒陳氏太極拳研究會以陳氏太極拳為核心，在台北、新北開設太極拳教學課程，包含新手入門班、養生太極、樂齡太極與企業太極社團。",
       "inLanguage": "zh-TW",
       "isPartOf": {
         "@id": "https://www.taichivip.com/#website"
@@ -177,7 +177,7 @@
           "name": "新北市陳氏太極拳協會"
         },
         {
-          "@type": "Thing",
+          "@type": "Person",
           "name": "陳發科宗師"
         },
         {
