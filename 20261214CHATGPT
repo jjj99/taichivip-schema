@@ -1,0 +1,229 @@
+
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.taichivip.com/#organization",
+      "name": "允軒陳氏太極拳研究會",
+      "url": "https://www.taichivip.com/",
+      "description": "允軒陳氏太極拳研究會以陳氏太極拳為核心，在台北、新北推廣傳習傳統陳氏太極拳，提供太極拳新手入門、養生太極、樂齡太極及企業太極團體課程，推展傳統文化、培養武德並促進身心健康。",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "臺北市"
+        },
+        {
+          "@type": "City",
+          "name": "新北市"
+        }
+      ],
+      "knowsAbout": [
+        "陳氏太極拳",
+        "傳統太極拳",
+        "養生太極拳",
+        "太極拳教學",
+        "太極拳運動",
+        "陳氏太極拳拳架",
+        "纏絲勁",
+        "虛實轉換",
+        "身法與步法",
+        "鬆活彈抖",
+        "太極拳呼吸與意念",
+        "太極拳健康促進",
+        "樂齡太極",
+        "銀髮族肌力與平衡運動",
+        "企業太極",
+        "員工健康促進",
+        "職場運動",
+        "ESG健康方案",
+        "太極拳與SDGs"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "允軒陳氏太極拳研究會教學課程",
+        "itemListElement": [
+          {
+            "@type": "OfferCatalog",
+            "name": "陳氏太極拳教學",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "陳氏太極拳新手入門班",
+                  "description": "從基本站姿、步法、重心轉換及簡單拳架開始，循序漸進學習陳氏太極拳。"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "傳統陳氏太極拳傳習",
+                  "description": "推廣傳習陳發科宗師當年在北平所傳授的傳統拳架，重視拳理、身法、步法、纏絲勁及身體運用。"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "養生與樂齡太極課程",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "養生太極拳",
+                  "description": "結合緩慢流暢的身體動作、呼吸調節、重心轉換及意念專注，培養身體協調與規律運動習慣。"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "樂齡太極",
+                  "description": "提供銀髮族肌力、平衡、步伐控制、身體柔軟度、關節活動、呼吸調節及動作記憶等運動練習。課程可依個人活動能力調整。"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "OfferCatalog",
+            "name": "企業太極與員工健康促進",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "企業太極社團",
+                  "description": "為企業規劃團體太極課程，透過身體伸展、呼吸調節、動作控制及團體練習，提供員工健康促進與職場運動活動。"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "企業員工健康促進講座",
+                  "description": "依企業需求規劃太極運動保健、身體活動、呼吸與動作控制、職場健康及ESG健康促進相關講座與活動。"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "辦公室太極運動",
+                  "description": "運用簡單易學的太極動作，提供辦公室及職場空間中的身體活動、伸展與動作協調練習。"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.taichivip.com/#website",
+      "url": "https://www.taichivip.com/",
+      "name": "允軒陳氏太極拳研究會",
+      "description": "台北太極拳教學、新北太極拳教學、養生太極拳、陳氏太極拳、樂齡太極與企業太極課程。",
+      "inLanguage": "zh-TW",
+      "publisher": {
+        "@id": "https://www.taichivip.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.taichivip.com/#webpage",
+      "url": "https://www.taichivip.com/",
+      "name": "台北太極拳教學、新北太極拳教學、養生太極拳｜允軒陳氏太極拳研究會",
+      "description": "允軒陳氏太極拳研究會以陳氏太極拳為核心，在台北、新北開設太極拳教學課程，包含新手入門班、樂齡太極與企業太極社團。",
+      "inLanguage": "zh-TW",
+      "isPartOf": {
+        "@id": "https://www.taichivip.com/#website"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "陳氏太極拳"
+        },
+        {
+          "@type": "Thing",
+          "name": "養生太極拳"
+        },
+        {
+          "@type": "Thing",
+          "name": "太極拳健康促進"
+        },
+        {
+          "@type": "Thing",
+          "name": "樂齡太極與銀髮族運動"
+        },
+        {
+          "@type": "Thing",
+          "name": "企業太極與員工健康促進"
+        },
+        {
+          "@type": "Thing",
+          "name": "太極拳與聯合國永續發展目標SDGs"
+        }
+      ],
+      "mentions": [
+        {
+          "@type": "Organization",
+          "name": "臺北市陳氏太極拳協會"
+        },
+        {
+          "@type": "Organization",
+          "name": "新北市陳氏太極拳協會"
+        },
+        {
+          "@type": "Thing",
+          "name": "陳發科宗師"
+        },
+        {
+          "@type": "Person",
+          "name": "潘詠周"
+        },
+        {
+          "@type": "Thing",
+          "name": "聯合國永續發展目標SDGs"
+        },
+        {
+          "@type": "Thing",
+          "name": "ESG員工健康促進"
+        }
+      ],
+      "keywords": [
+        "台北太極拳教學",
+        "新北太極拳教學",
+        "養生太極拳",
+        "允軒陳氏太極拳研究會",
+        "陳氏太極拳",
+        "陳氏太極拳教學",
+        "太極拳入門",
+        "太極拳運動",
+        "太極拳的好處",
+        "太極拳健康促進",
+        "太極拳平衡訓練",
+        "太極拳肌力訓練",
+        "太極拳柔軟度",
+        "太極拳呼吸調節",
+        "太極拳身心協調",
+        "纏絲勁",
+        "樂齡太極",
+        "銀髮族太極拳",
+        "長者肌力運動",
+        "長者平衡運動",
+        "企業太極",
+        "企業太極社團",
+        "員工健康促進",
+        "職場健康",
+        "ESG健康方案",
+        "太極拳與SDGs"
+      ],
+      "mainEntity": {
+        "@id": "https://www.taichivip.com/#organization"
+      }
+    }
+  ]
+}
