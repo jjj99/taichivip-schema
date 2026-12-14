@@ -1,0 +1,128 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["SportsActivityLocation", "EducationalOrganization"],
+      "@id": "https://www.taichivip.com/#organization",
+      "name": "允軒陳氏太極拳研究會",
+      "alternateName": [
+        "臺北市陳氏太極拳協會",
+        "新北市陳氏太極拳協會"
+      ],
+      "url": "https://www.taichivip.com/",
+      "description": "允軒陳氏太極拳研究會傳習陳發科宗師與潘詠周大師一脈相承之傳統陳氏太極拳架，在台北市與新北市開設太極拳教學課程，包含新手入門班、養生太極、樂齡太極與企業太極社團，透過緩慢流暢動作、深長呼吸與意念專注，培養平衡力、下肢肌力與身心協調。",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "台北市"
+        },
+        {
+          "@type": "City",
+          "name": "新北市"
+        }
+      ],
+      "knowsAbout": [
+        "台北太極拳教學",
+        "新北太極拳教學",
+        "養生太極拳",
+        "陳氏太極拳傳統拳架",
+        "樂齡太極銀髮肌力平衡",
+        "企業太極社團與ESG健康促進"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "允軒陳氏太極拳教學課程",
+        "itemListElement": [
+          {
+            "@type": "Course",
+            "name": "陳氏太極拳新手入門班",
+            "description": "從基本站姿、步法、重心轉換及簡單拳架開始，循序漸進學習陳氏太極拳身法、纏絲勁與呼吸配合，培養身體穩定性與協調能力。",
+            "provider": {
+              "@id": "https://www.taichivip.com/#organization"
+            },
+            "audience": {
+              "@type": "Audience",
+              "audienceType": "運動初學者、想培養規律運動習慣的成人"
+            }
+          },
+          {
+            "@type": "Course",
+            "name": "養生太極拳課程",
+            "description": "結合傳統太極拳、呼吸調節與意念專注的全身性低衝擊運動，透過緩慢流暢的動作舒展全身關節、放鬆肩頸腰背並釋放日常壓力。",
+            "provider": {
+              "@id": "https://www.taichivip.com/#organization"
+            },
+            "audience": {
+              "@type": "Audience",
+              "audienceType": "一般成人、重視日常身心調節與體能保養者"
+            }
+          },
+          {
+            "@type": "Course",
+            "name": "樂齡太極課程",
+            "description": "專為銀髮族與長者設計的肌力與平衡運動，透過重心轉換、步伐練習與下肢動作訓練身體穩定，可依個人活動能力調整幅度，亦支援扶椅或坐姿練習。",
+            "provider": {
+              "@id": "https://www.taichivip.com/#organization"
+            },
+            "audience": {
+              "@type": "Audience",
+              "audienceType": "銀髮族、中高齡長者"
+            }
+          },
+          {
+            "@type": "Course",
+            "name": "企業太極課程與企業太極社團",
+            "description": "為企業員工打造的專屬團體太極課程，無需特殊器材或服裝，在辦公室或會議室即可進行，幫助久坐上班族舒展肩頸腰背、提升專注力並落實職場健康促進與ESG目標。",
+            "provider": {
+              "@id": "https://www.taichivip.com/#organization"
+            },
+            "audience": {
+              "@type": "Audience",
+              "audienceType": "企業福委會、久坐辦公室上班族、職場團隊"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.taichivip.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "陳氏太極拳與一般太極拳有什麼不同？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "陳氏太極拳是傳統太極拳的重要流派之一，具有鮮明的身法、步法及勁力運用特色，包含纏絲勁（螺旋纏繞與連貫運動）、虛實轉換、鬆活彈抖、腰胯脊椎與四肢整體配合，以及呼吸與意念的協調。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "太極拳可以每天練習嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。太極拳可依個人活動能力調整練習時間與強度，初學者可以從基本動作及短時間練習開始，逐步熟悉動作與呼吸的配合，再依身體狀況增加練習時間，持續且規律的練習最為重要。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何開始學習太極拳？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "初學者建議從基本站姿、步法、重心轉換及簡單拳架開始，再逐步學習身法、呼吸與動作連貫性。允軒陳氏太極拳研究會在台北與新北提供陳氏太極拳教學、養生太極、樂齡太極及企業團體課程，讓不同年齡與需求的人都能循序漸進學習。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "樂齡太極與一般運動有什麼不同？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "樂齡太極重視動作的連貫性、身體控制及重心轉換，並配合呼吸、姿勢與身體感受。課程可依個人狀況調整動作幅度、站姿及練習時間，也可以採取扶椅或坐姿動作等方式，提供不同活動能力的長者安全參與機會。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
